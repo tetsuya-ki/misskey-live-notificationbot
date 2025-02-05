@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "misskey-live-notificationbot"
+version = "0.1.0"
+description = ""
+authors = ["tetsuya-ki <64536338+tetsuya-ki@users.noreply.github.com>"]
+license = "MIT License"
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+mipa = "^0.4.3"
+discord-py = "^2.4.0"
+python-dateutil = "^2.9.0.post0"
+defusedxml = "^0.7.1"
+python-dotenv = "^1.0.1"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
